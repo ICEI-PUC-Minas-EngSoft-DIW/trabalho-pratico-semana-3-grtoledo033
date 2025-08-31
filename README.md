@@ -8,10 +8,10 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Gabriel Rangel De Toledo
+- Matricula: 899902
+- Proposta de projeto escolhida: 1. Pessoas e Produções
+- Breve descrição sobre seu projeto: Fiz uma descrição breve da minha carreira musical.
 
 
 ## Print do(s) wireframe(s) criado
