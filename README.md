@@ -16,9 +16,11 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Print do(s) wireframe(s) criado
 
-<<  COLOQUE A IMAGEM AQUI >>
+<img width="413" height="611" alt="{8D1A1758-78D4-46E2-96FB-25710F1FCE16}" src="https://github.com/user-attachments/assets/06aebae6-d604-4701-b8a1-657c9d95de5d" />
+
 
 
 ## Print da home-page criada
 
-<<  COLOQUE A IMAGEM AQUI >>
+![Uploading {034AE88D-8D73-45F4-B70F-AE82ED34F94A}.png…]()
+
