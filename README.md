@@ -23,4 +23,6 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 ## Print da home-page criada
 
 <img width="1892" height="866" alt="{DA394AFF-3863-448A-857A-C8556C051399}" src="https://github.com/user-attachments/assets/2ad7218f-ff68-416f-8fbc-1defbfe93929" />
+<img width="1911" height="865" alt="{259E77CC-9BA8-4929-95F1-0F7179404450}" src="https://github.com/user-attachments/assets/82bd1f3e-2fb9-41ca-a5ca-ce249e2d8bb6" />
+
 
